@@ -17,6 +17,7 @@
 - Trimmed public documentation to operator-useful material.
 - OpenSSH over the Tailnet is the supported SSH path. Bootstrap disables
   Tailscale SSH before the operator login test.
+- The Scorecard CI workflow uses `ossf/scorecard-action` v2.6.0.
 
 ### Added
 
