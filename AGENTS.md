@@ -3,8 +3,9 @@
 This repository contains the `vpsbuddy` Bash CLI for securely bootstrapping
 fresh VPS hosts. Run the guided CLI on the VPS after the operator has logged in.
 
-Keep this file lean. Load detailed docs in `documentation/` when changing
-behavior:
+Run `make check` before each commit. It does not touch the host.
+
+Load detailed docs in `documentation/` when changing behavior:
 
 - `documentation/README.md` for operator notes
 - `documentation/security-model.md` for the phased hardening model
